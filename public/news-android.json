@@ -42,5 +42,15 @@
       "Fixed: an expense in a brand-new wallet no longer gets stuck.",
       "Performance and stability improvements."
     ]
+  },
+  "1.0.30+85": {
+    "es": [
+      "Nuevo: filtro personalizado de rango de fechas.",
+      "Mejoras de rendimiento y seguridad."
+    ],
+    "en": [
+      "New: custom date range filter.",
+      "Performance and security improvements."
+    ]
   }
 }
