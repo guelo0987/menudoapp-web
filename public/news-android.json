@@ -52,5 +52,15 @@
       "New: custom date range filter.",
       "Performance and security improvements."
     ]
+  },
+  "1.0.31+86": {
+    "es": [
+      "Nuevo: mueve dinero entre tus cuentas, sin que cuente como gasto ni ingreso.",
+      "Mejoras de rendimiento y seguridad."
+    ],
+    "en": [
+      "New: move money between your wallets, without it counting as an expense or income.",
+      "Performance and security improvements."
+    ]
   }
 }
