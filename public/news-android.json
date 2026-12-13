@@ -62,5 +62,15 @@
       "New: move money between your wallets, without it counting as an expense or income.",
       "Performance and security improvements."
     ]
+  },
+  "1.0.32+87": {
+    "es": [
+      "Arreglado: el dictado por voz ahora funciona en teléfonos sin los servicios de Google, como algunos Huawei.",
+      "Mejoras de rendimiento y estabilidad."
+    ],
+    "en": [
+      "Fixed: voice dictation now works on phones without Google services, like some Huawei phones.",
+      "Performance and stability improvements."
+    ]
   }
 }
