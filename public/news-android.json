@@ -72,5 +72,15 @@
       "Fixed: voice dictation now works on phones without Google services, like some Huawei phones.",
       "Performance and stability improvements."
     ]
+  },
+  "1.0.33+88": {
+    "es": [
+      "Ahora Menudo abre más rápido cuando la señal está mala.",
+      "Mejoras de rendimiento y estabilidad."
+    ],
+    "en": [
+      "Menudo now opens faster on a weak connection.",
+      "Performance and stability improvements."
+    ]
   }
 }
