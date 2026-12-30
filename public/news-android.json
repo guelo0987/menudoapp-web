@@ -82,5 +82,17 @@
       "Menudo now opens faster on a weak connection.",
       "Performance and stability improvements."
     ]
+  },
+  "1.0.34+89": {
+    "es": [
+      "Al eliminar una categoría, ahora eliges qué hacer con sus gastos: pasarlos a otra o borrarlos.",
+      "Nuevo: mira todos los gastos de una categoría en Ajustes → Categorías.",
+      "Mejoras en las recurrencias y en el dictado por voz."
+    ],
+    "en": [
+      "When you delete a category, you now choose what happens to its expenses: move them to another one or delete them.",
+      "New: see all of a category's expenses in Settings → Categories.",
+      "Improvements to recurring transactions and voice entry."
+    ]
   }
 }
